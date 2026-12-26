@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&family=Syne:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --bg: #0d0d0e;
+  --surface: #141416;
+  --surface2: #1a1a1d;
+  --surface3: #202023;
+  --border: #252528;
+  --border2: #2e2e32;
+  --bronze: #b8976a;
+  --bronze-dim: #7a6244;
+  --bronze-faint: rgba(184,151,106,0.08);
+  --text: #e8e6e1;
+  --text-2: #9a9893;
+  --text-3: #5c5b58;
+  --green: #4caf7d;
+  --green-dim: rgba(76,175,125,0.12);
+  --red: #e05c5c;
+  --red-dim: rgba(224,92,92,0.12);
+  --amber: #e0a84a;
+  --amber-dim: rgba(224,168,74,0.12);
+  --font-mono: 'DM Mono', monospace;
+  --font-display: 'Syne', sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  line-height: 1.5;
+  overflow: hidden;
+  height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root { height: 100vh; display: flex; flex-direction: column; }
+
+/* scrollbar */
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--border2); border-radius: 2px; }
+
+/* shared */
+input, select, textarea, button { font-family: var(--font-mono); }
+input[type=number]::-webkit-inner-spin-button { -webkit-appearance: none; }
+
+@keyframes pulse { 0%,100%{opacity:1} 50%{opacity:0.3} }
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes fadeUp { from{opacity:0;transform:translateY(6px)} to{opacity:1;transform:translateY(0)} }
+@keyframes loadSlide { 0%{left:-40%} 100%{left:100%} }
+
+.fade-up { animation: fadeUp 0.2s ease; }
