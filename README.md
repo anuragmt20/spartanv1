@@ -1,6 +1,5 @@
 # SPARTANS: Trade Journal
 
-*Disciplined self-analysis. Log, review, and compound.*
 
 SPARTANS is a web app for journaling perpetual futures trades, built around Hyperliquid-style trading. You log a trade when you open it, complete it when you close it, and review your performance over time. Trades are entered manually; the app does not connect to any exchange.
 
